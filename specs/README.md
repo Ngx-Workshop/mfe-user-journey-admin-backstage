@@ -4,4 +4,4 @@
 
 - [002 Design system](002-design-system/spec.md) — Complete; local checks and read-only shell smoke verified.
 
-- [003-static-deployment-cleanup](003-static-deployment-cleanup/spec.md): Static deployment cleanup; helper verified, Actions rollout pending.
+- [003-static-deployment-cleanup](003-static-deployment-cleanup/spec.md): Static deployment cleanup; helper tests, Actions rollout and live Nginx entrypoints verified.
